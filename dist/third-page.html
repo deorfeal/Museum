@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/swiper.css">
+    <link rel="stylesheet" href="css/fancybox.css">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a class="header__logo logo" href="#">
+                    <img class="logo__img" src="images/logo.svg" alt="img">
+                </a>
+                <div class="header__langs langs">
+                    <ul class="langs__list langs-list">
+                        <li class="langs-list__item langs-item">
+                            <a class="langs-item__link" href="#">
+                                KZ
+                            </a>
+                        </li>
+                        <li class="langs-list__item langs-item langs-item--active">
+                            РУ
+                        </li>
+                        <li class="langs-list__item langs-item">
+                            <a class="langs-item__link" href="#">
+                                EN
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="header__time time">
+                    <div class="time__schedule time-schedule">
+                        <div class="time-schedule__suptext">
+                            [режим работы]
+                        </div>
+                        <div class="time-schedule__time">
+                            пн–вс: 9:00-20:00
+                        </div>
+                    </div>
+                    <div class="time__current time-current">
+                        <div class="time-current__digits">
+                            9
+                        </div>
+                        <span>
+                            :
+                        </span>
+                        <div class="time-current__digits">
+                            27
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="wrapper">
+        <main class="main">
+            <div class="main__background background">
+                <picture class="background__img">
+                    <img src="images/background.png" alt="bg">
+                </picture>
+            </div>
+            <section class="main__page page page--vertical">
+                <div class="container">
+                    <div class="page__inner">
+                        <div class="page__data data">
+                            <div class="data__inner">
+                                <h2 class="data__title title">
+                                    <span>
+                                        Расписание мероприятий на сегодня
+                                    </span>
+                                </h2>
+                                <table class="data__table table">
+                                    <thead class="table-header">
+                                        <tr class="table-header__row table-row">
+                                            <th class="table-row__cell cell">[время]</th>
+                                            <th class="table-row__cell cell">[этаж]</th>
+                                            <th class="table-row__cell cell">[мероприятие]</th>
+                                            <th class="table-row__cell cell">[место проведения]</th>
+                                            <th class="table-row__cell cell">[вход]</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="table-body">
+                                        <tr class="table-body__row table-row">
+                                            <td class="table-row__cell cell">16:00</td>
+                                            <td class="table-row__cell cell">01</td>
+                                            <td class="table-row__cell cell">Презентация проекта X</td>
+                                            <td class="table-row__cell cell">Зона мероприятий</td>
+                                            <td class="table-row__cell cell">по регистрации</td>
+                                        </tr>
+                                        <tr class="table-body__row table-row">
+                                            <td class="table-row__cell cell">17:00</td>
+                                            <td class="table-row__cell cell">02</td>
+                                            <td class="table-row__cell cell">Показ короткометражек от ведущих режиссеров
+                                                Центральной Азии</td>
+                                            <td class="table-row__cell cell">AI Cinema</td>
+                                            <td class="table-row__cell cell">по регистрации</td>
+                                        </tr>
+                                        <tr class="table-body__row table-row">
+                                            <td class="table-row__cell cell">18:00</td>
+                                            <td class="table-row__cell cell">03</td>
+                                            <td class="table-row__cell cell">Подведение итогов хакатона N</td>
+                                            <td class="table-row__cell cell">Зона мероприятий</td>
+                                            <td class="table-row__cell cell">вход свободный</td>
+                                        </tr>
+                                        <tr class="table-body__row table-row table-row--highlighted">
+                                            <td class="table-row__cell cell">19:00</td>
+                                            <td class="table-row__cell cell">05</td>
+                                            <td class="table-row__cell cell">Public talk «Трансгуманизм сегодня»</td>
+                                            <td class="table-row__cell cell">Зона мероприятий</td>
+                                            <td class="table-row__cell cell">по регистрации</td>
+                                        </tr>
+                                        <tr class="table-body__row table-row">
+                                            <td class="table-row__cell cell">18:00</td>
+                                            <td class="table-row__cell cell">30</td>
+                                            <td class="table-row__cell cell">Подведение итогов хакатона N</td>
+                                            <td class="table-row__cell cell">Зона мероприятий</td>
+                                            <td class="table-row__cell cell">вход свободный</td>
+                                        </tr>
+                                        <tr class="table-body__row table-row">
+                                            <td class="table-row__cell cell">17:00</td>
+                                            <td class="table-row__cell cell">02</td>
+                                            <td class="table-row__cell cell">Показ короткометражек от ведущих режиссеров
+                                                Центральной Азии</td>
+                                            <td class="table-row__cell cell">AI Cinema</td>
+                                            <td class="table-row__cell cell">по регистрации</td>
+                                        </tr>
+                                        <tr class="table-body__row table-row">
+                                            <td class="table-row__cell cell">17:00</td>
+                                            <td class="table-row__cell cell">02</td>
+                                            <td class="table-row__cell cell">Показ короткометражек от ведущих режиссеров
+                                                Центральной Азии</td>
+                                            <td class="table-row__cell cell">AI Cinema</td>
+                                            <td class="table-row__cell cell">по регистрации</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="data__decorations decorations">
+                                <div class="decorations__square"></div>
+                                <div class="decorations__square"></div>
+                                <div class="decorations__square"></div>
+                                <div class="decorations__square"></div>
+                            </div>
+                        </div>
+                        <div class="page__information information">
+                            <div class="information__price price">
+                                <div class="price__inner">
+                                    <h2 class="price__title title">
+                                        <span>
+                                            Стоимость билетов
+                                        </span>
+                                        <span>
+                                            с экскурсией
+                                        </span>
+                                    </h2>
+                                    <ul class="price__list price-list">
+                                        <li class="price-list__item price-item">
+                                            <div class="price-item__suptext">
+                                                [cтандартный]
+                                            </div>
+                                            <div class="price-item__text">
+                                                2500
+                                            </div>
+                                        </li>
+                                        <li class="price-list__item price-item">
+                                            <div class="price-item__suptext">
+                                                [детский]
+                                            </div>
+                                            <div class="price-item__text">
+                                                1000
+                                            </div>
+                                        </li>
+                                        <li class="price-list__item price-item">
+                                            <div class="price-item__suptext">
+                                                [студентческий]
+                                            </div>
+                                            <div class="price-item__text">
+                                                1500
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <p class="price__text">
+                                        Без экскурсии вход бесплатный. <br>
+                                        Приобрести билеты можно в кассе.
+                                    </p>
+                                </div>
+                                <div class="price__decorations decorations">
+                                    <div class="decorations__square"></div>
+                                    <div class="decorations__square"></div>
+                                    <div class="decorations__square"></div>
+                                    <div class="decorations__square"></div>
+                                </div>
+                            </div>
+                            <div class="information__additional additional">
+                                <div class="additional__inner">
+                                    <div class="additional__box additional-box">
+                                        <h2 class="additional-box__title title">
+                                            <span>
+                                                Индивидуальная экскурсия
+                                            </span>
+                                        </h2>
+                                        <ul class="additional-box__list additional-list">
+                                            <li class="additional-list__item additional-item">
+                                                <div class="additional-item__suptext">
+                                                    [группа]
+                                                </div>
+                                                <div class="additional-item__text">
+                                                    1-5 человек
+                                                </div>
+                                            </li>
+                                            <li class="additional-list__item additional-item">
+                                                <div class="additional-item__suptext">
+                                                    [время]
+                                                </div>
+                                                <div class="additional-item__text">
+                                                    в любое время работы музея с 9:00 до 20:00
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="additional__box additional-box">
+                                        <h2 class="additional-box__title title">
+                                            <span>
+                                                групповая экскурсия
+                                            </span>
+                                        </h2>
+                                        <ul class="additional-box__list additional-list">
+                                            <li class="additional-list__item additional-item">
+                                                <div class="additional-item__suptext">
+                                                    [группа]
+                                                </div>
+                                                <div class="additional-item__text">
+                                                    до 15 человек
+                                                </div>
+                                            </li>
+                                            <li class="additional-list__item additional-item">
+                                                <div class="additional-item__suptext">
+                                                    [оплата]
+                                                </div>
+                                                <div class="additional-item__text">
+                                                    за каждого посетителя
+                                                </div>
+                                            </li>
+                                            <li class="additional-list__item additional-item">
+                                                <div class="additional-item__suptext">
+                                                    [время]
+                                                </div>
+                                                <div class="additional-item__text">
+                                                    на казахском - в 12:00, 15:00, 18:00 <br>
+                                                    на русском – в 13:00, 16:00, 19:00 <br>
+                                                    на английском – в 14:00 и 17:00.
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="additional__decorations decorations">
+                                    <div class="decorations__square"></div>
+                                    <div class="decorations__square"></div>
+                                    <div class="decorations__square"></div>
+                                    <div class="decorations__square"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="footer"></footer>
+    </div>
+
+    <script src="js/jquery.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/fancybox.js"></script>
+    <script src="js/main.min.js"></script>
+</body>
+
+</html>
